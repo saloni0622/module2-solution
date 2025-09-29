@@ -1,0 +1,16 @@
+body {
+  background: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+#main-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  min-height: 200px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.list-group .list-group-item {
+  cursor: pointer;
+}
